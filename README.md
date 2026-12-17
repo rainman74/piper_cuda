@@ -24,21 +24,24 @@ published in the Releases section of this repository:
 - `voices/` — Piper voice models (`.onnx`, stored with Git LFS), their
   `.onnx.json` configs, per-voice `.MODEL_CARD` files and voice license texts.
   See `voices/README.md` for the license of each voice.
+- `onnxruntime_providers_cuda.dll` — ONNX Runtime 1.32.0 CUDA execution
+  provider for Windows x64 (MIT), stored with Git LFS. Required for `--cuda`.
 - `licenses/` — third-party license texts and notices for the software bundled
   in the released `piper.exe` and `onnxruntime_providers_cuda.dll`.
 - `THIRD_PARTY_NOTICES.txt` — component overview for the release binaries.
 - `LICENSE` — GNU GPL v3.0 text.
 
-Local-only (ignored by Git): `venv/`, `_test_wavs/`, `*.exe`,
-`*.dll`, build artifacts and the private push script `.___PUSH___.cmd`.
+Local-only (ignored by Git): `venv/`, `_test_wavs/`, `*.exe`, all `*.dll`
+except `onnxruntime_providers_cuda.dll`, build artifacts and the private push
+script `.___PUSH___.cmd`.
 
 ## CUDA runtime
 
 `piper.exe` works standalone for CPU synthesis. For `--cuda`, the following
 DLLs must be next to it:
 
-- `onnxruntime_providers_cuda.dll` (included in the release zip; from
-  `onnxruntime-gpu==1.32.0`)
+- `onnxruntime_providers_cuda.dll` (in this repository and in the release zip;
+  from `onnxruntime-gpu==1.32.0`)
 - CUDA 13 runtime: `cublas64_13.dll`, `cublasLt64_13.dll`, `cudart64_13.dll`,
   `nvrtc64_130_0.dll`, `nvrtc-builtins64_135.dll`
 - cuDNN 9 for CUDA 13: `cudnn64_9.dll`, `cudnn_adv64_9.dll`,

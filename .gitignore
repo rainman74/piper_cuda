@@ -7,6 +7,7 @@ venv/
 _test_wavs/
 *.exe
 *.dll
+!onnxruntime_providers_cuda.dll
 *.pyd
 
 # Build artifacts
