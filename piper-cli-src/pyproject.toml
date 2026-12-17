@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piper-cli-compat"
+version = "1.0.0"
+description = "piper-cli.exe: Piper 1.9.x with the command line options of Piper 1.2.x"
+requires-python = ">=3.9"
+
+[project.scripts]
+piper-cli = "piper_cli_compat:main"
+
+[tool.setuptools]
+py-modules = ["piper_cli_compat"]

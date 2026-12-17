@@ -1,0 +1,52 @@
+Third-party components in piper.exe (Windows x86_64 build)
+==========================================================
+
+Piper 1.9.2 / piper_tts
+  License: GPL-3.0-or-later
+  License text: licenses/piper1-gpl/COPYING
+  Source: https://github.com/OHF-Voice/piper1-gpl/tree/v1.9.2
+  Included data licenses: licenses/piper1-gpl/LICENSE.g2pW-Apache-2.0,
+    LICENSE.hebrew, LICENSE.lithuanian, LICENSE.rules, LICENSE.tashkeel
+
+espeak-ng (espeak-ng-data and espeakbridge)
+  License: GPL-3.0-or-later
+  License text: licenses/espeak-ng/COPYING
+
+ONNX Runtime 1.32
+  - onnxruntime core in piper.exe and onnxruntime_providers_cuda.dll
+  License: MIT
+  License text: licenses/onnxruntime/LICENSE
+  Third-party notices: licenses/onnxruntime/ThirdPartyNotices.txt
+  Privacy notice: licenses/onnxruntime/Privacy.md
+
+Python 3.12 runtime
+  License: PSF-2.0
+  License text: licenses/python/LICENSE.txt
+
+NumPy 2.5.5
+  License: BSD-3-Clause and bundled component licenses
+  License texts: licenses/numpy/
+
+protobuf 7.37.0
+  License: BSD-3-Clause
+  License text: licenses/protobuf/LICENSE
+
+FlatBuffers 26.12.11
+  License: Apache-2.0
+  License text: licenses/flatbuffers/LICENSE
+
+packaging 26.4
+  License: Apache-2.0 OR BSD-2-Clause
+  License texts: licenses/packaging/
+
+pathvalidate 3.3.1
+  License: MIT
+  License text: licenses/pathvalidate/LICENSE
+
+PyInstaller 6.22.3 (bootloader)
+  License text: licenses/pyinstaller/COPYING.txt
+
+Not bundled: NVIDIA CUDA 13 runtime and NVIDIA cuDNN 9 (runtime prerequisites
+for --cuda; see README.txt) and voice models.  Voice model licensing is
+documented in each voice's MODEL_CARD at
+https://huggingface.co/rhasspy/piper-voices.

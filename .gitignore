@@ -1,0 +1,19 @@
+# Private helper scripts
+.___CLAUDE___.cmd
+.___PUSH___.cmd
+
+# Local runtime environment, binaries and generated files
+venv/
+voices/
+_test_wavs/
+*.exe
+*.dll
+*.pyd
+
+# Build artifacts
+piper-cli-src/build/
+*.egg-info/
+__pycache__/
+*.pyc
+*.part
+logs/
