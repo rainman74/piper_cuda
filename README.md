@@ -50,8 +50,12 @@ DLLs must be next to it:
   `cudnn_ext64_9.dll`, `cudnn_graph64_9.dll`, `cudnn_heuristic64_9.dll`,
   `cudnn_ops64_9.dll`
 
-Alternatively, install the NVIDIA CUDA Toolkit 13.x and NVIDIA cuDNN 9.x for
-CUDA 13. CUDA 12 libraries alone are not sufficient for this build.
+Installing the two official NVIDIA SDKs provides these runtime DLLs:
+- [NVIDIA CUDA Toolkit 13.x](https://developer.nvidia.com/cuda-toolkit-archive) — CUDA Runtime, cuBLAS/cuBLASLt and NVRTC
+- [NVIDIA cuDNN 9.x](https://developer.nvidia.com/cudnn-downloads) — cuDNN 9 runtime, CUDA 13 build
+
+Place the runtime DLLs next to `piper.exe` or make them available on `PATH`.
+CUDA 12 libraries alone are not sufficient for this build.
 
 ## Build outline
 
