@@ -1,0 +1,18 @@
+# Model card for Thorsten Hessisch (high)
+Source: https://huggingface.co/Thorsten-Voice/Hessisch
+License: CC0-1.0
+
+---
+license: cc0-1.0
+language:
+- de
+pipeline_tag: text-to-speech
+tags:
+- tts
+- Thorsten-Voice
+- text-to-speech
+- hessisch
+---
+
+# Guude!
+Guckst Du hier für mehr Infos: [https://www.Thorsten-Voice.de/guude](https://www.Thorsten-Voice.de/guude)

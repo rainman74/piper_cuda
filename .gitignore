@@ -4,7 +4,6 @@
 
 # Local runtime environment, binaries and generated files
 venv/
-voices/
 _test_wavs/
 *.exe
 *.dll

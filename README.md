@@ -3,10 +3,9 @@
 CUDA-enabled Windows build of [Piper](https://github.com/OHF-Voice/piper1-gpl) 1.9.2
 with a Piper 1.2.x-compatible command line.
 
-This repository contains the compatibility-wrapper source, voice test helpers
-and third-party license texts. Prebuilt Windows binaries are available from the
-[piper1-gpl v1.9.2 release](https://github.com/rainman74/piper1-gpl/releases/tag/v1.9.2)
-(`piper_exe-1.9.2_x86_64.zip`).
+This repository contains the compatibility-wrapper source, voice models and
+test helpers, and third-party license texts. Prebuilt Windows binaries are
+published in the Releases section of this repository.
 
 ## Contents
 
@@ -20,14 +19,16 @@ and third-party license texts. Prebuilt Windows binaries are available from the
 - `_test_voices.cmd` — runs `_test_speakers.py`, then generates one WAV per
   single-speaker voice with the language-appropriate text from `_test_text.json`.
 - `_test_text.json` — test sentences keyed by locale (`de_DE`, `en_GB`).
+- `voices/` — Piper voice models (`.onnx`, stored with Git LFS), their
+  `.onnx.json` configs, per-voice `.MODEL_CARD` files and voice license texts.
+  See `voices/README.md` for the license of each voice.
 - `licenses/` — third-party license texts and notices for the software bundled
   in the released `piper.exe` and `onnxruntime_providers_cuda.dll`.
 - `THIRD_PARTY_NOTICES.txt` — component overview for the release binaries.
 - `LICENSE` — GNU GPL v3.0 text.
 
-Local-only (ignored by Git): `venv/`, `voices/`, `_test_wavs/`, `*.exe`,
+Local-only (ignored by Git): `venv/`, `_test_wavs/`, `*.exe`,
 `*.dll`, build artifacts and the private push script `.___PUSH___.cmd`.
-Voice models and NVIDIA CUDA/cuDNN DLLs are not redistributed here.
 
 ## CUDA runtime
 
@@ -69,6 +70,9 @@ The wrapper source and helper scripts are licensed under GPL-3.0-or-later (see
 `LICENSE`). Piper is GPL-3.0-or-later; see `licenses/piper1-gpl/`. The license
 texts and notices of all third-party components included in the released
 binaries are collected under `licenses/`; the overview is in
-`THIRD_PARTY_NOTICES.txt`. NVIDIA CUDA and cuDNN are not part of this
-repository or the release archive and are subject to NVIDIA's own license
-terms.
+`THIRD_PARTY_NOTICES.txt`. NVIDIA CUDA and cuDNN are subject to NVIDIA's own
+license terms.
+
+Voice models are not covered by the GPL. Each voice has its own license, stated
+in its `.MODEL_CARD` file and summarized in `voices/README.md`. Check those
+terms before commercial use or redistribution.
