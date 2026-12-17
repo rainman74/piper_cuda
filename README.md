@@ -5,7 +5,9 @@ with a Piper 1.2.x-compatible command line.
 
 This repository contains the compatibility-wrapper source, voice models and
 test helpers, and third-party license texts. Prebuilt Windows binaries are
-published in the Releases section of this repository.
+published in the Releases section of this repository:
+[piper_cuda v1.9.2](https://github.com/rainman74/piper_cuda/releases/tag/v1.9.2)
+(`piper_exe-1.9.2_x86_64.zip`).
 
 ## Contents
 
